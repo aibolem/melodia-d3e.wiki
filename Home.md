@@ -1,6 +1,34 @@
-[Welcome to the melodia-d3e wiki!](https://github.com/aibolem/melodia-d3e/wiki/Home)
+[Welcome to t[Welcome to the melodia-d3e wiki!](https://github.com/aibolem/melodia-d3e/wiki/Home)
+
+![YFHF2078](https://github.com/user-attachments/assets/0a587c14-6f09-4847-9a31-83e4802449e0)
+
+# aibolem/melodia-d3e .midi visualisation on https://www.youtube.com/@Aibolem
+
+REMBÆЯuNg great 🎨 ARTWEST'S från mitt ☶ d'bARgen ...
 
 
+<img width="1138" height="188" alt="image" src="https://github.com/user-attachments/assets/270e1106-e760-413c-8131-baf81dfdf6cc" />
+
+
+JossePe Verdi V S 
+
+Verdi_JossePe_IV_S.mid
+
+https://youtu.be/Qr0FVkjEvGU
+
+<img width="1365" height="713" alt="image" src="https://github.com/user-attachments/assets/ba20d170-88f1-4652-8b35-e75e037a0200" />
+
+Tchaikovsky - Waltz of the Flowers.mid
+
+https://www.youtube.com/watch?v=0joWHF7VzvA
+
+<img width="1257" height="628" alt="image" src="https://github.com/user-attachments/assets/e5cc87f2-9105-479a-be06-130dbbfd2add" />
+
+Giya Kancheli_Is_aq_aris.mid
+
+https://youtu.be/4A3qLK24Tw0
+
+<img width="914" height="737" alt="image" src="https://github.com/user-attachments/assets/b2e820a4-94a6-4887-a30b-ec5cb516b11a" />
 
 
 
@@ -3874,3 +3902,21 @@ Wagner, Richard - Traume.mid
 Weber - Rondo Brillande.mid
 
 ```
+
+
+based on TemPlate:
+
+# ci_temp A₽p html [hимик тАбЛи©А℞ мен'Де Лёв]
+
+Temperature Simulation
+----------------------
+[inde_ხ](https://barionleg.github.io/ci_temp/index.html) by [©urva$TEC](https://github.com/barionleg/CurvasTES/blob/master/index.html)
+
+A small visualization of particles and their reactions to different temperatures created in HTML5 and JavaScript.
+
+A [Pen](https://codepen.io/barionleg/pen/ExrBmBg) by [Bankn8II©$A](https://codepen.io/barionleg) on [CodePen](https://codepen.io).
+
+[License](https://codepen.io/license/pen/ExrBmBg).
+
+
+20251001 PARIS Fr.
