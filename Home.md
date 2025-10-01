@@ -1,5 +1,7 @@
 [Welcome to the melodia-d3e wiki!](https://github.com/aibolem/melodia-d3e/wiki/Home)
 
+### drㅎ. Aybolit (Aibolem) 🎶АйбоЛиm МЕЛОДИЯRლი ბ.
+
 # 1932 DediCATEd тО frau Mutter MeгY Отт.
 
 ლი ბ.🔩 
