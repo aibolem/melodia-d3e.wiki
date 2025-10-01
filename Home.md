@@ -1,8 +1,9 @@
-[Welcome to t[Welcome to the melodia-d3e wiki!](https://github.com/aibolem/melodia-d3e/wiki/Home)
+[Welcome to the melodia-d3e wiki!](https://github.com/aibolem/melodia-d3e/wiki/Home)
 
 ![YFHF2078](https://github.com/user-attachments/assets/0a587c14-6f09-4847-9a31-83e4802449e0)
 
 # aibolem/melodia-d3e .midi visualisation on https://www.youtube.com/@Aibolem
+
 
 REMBÆЯuNg great 🎨 ARTWEST'S från mitt ☶ d'bARgen ...
 
