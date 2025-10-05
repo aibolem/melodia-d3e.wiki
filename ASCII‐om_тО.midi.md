@@ -1,4 +1,4 @@
-[Welcome to the ascii-om_to-midi wiki!](https://github.com/aibolem/ascii-om_to-midi/wiki/)
+[Welcome to the ASCII-om_тО.midi wiki!](https://github.com/aibolem/ascii-om_to-midi/wiki/)
 
 
 
