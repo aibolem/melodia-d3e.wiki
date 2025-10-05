@@ -1,3 +1,5 @@
+[Анализ распределения цвета M&M](https://github.com/aibolem/tesla/wiki/gonvert-%26-Анализ-распределения-цвета-M%26M/)
+
 Анализ распределения цвета M&M
 
 https://joshmadison.com/2007/12/02/mms-color-distribution-analysis/
